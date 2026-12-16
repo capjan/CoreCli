@@ -18,6 +18,16 @@ dotnet tool install --global CoreCli.IpInfo
 dotnet tool install --global CoreCli.UpInfo
 ```
 
+## IP addresses without an external request
+
+`ipinfo` normally queries `api.ipify.org` for the public IPv4 address. To list only local addresses, including IPv6, run:
+
+```sh
+ipinfo --local --ipv6
+```
+
+If the old `cap.ipinfo` global tool owns the same command, uninstall it with `dotnet tool uninstall --global cap.ipinfo` before installing `CoreCli.IpInfo`.
+
 ## Build and test
 
 ```sh
